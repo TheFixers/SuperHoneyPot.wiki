@@ -1,1 +1,1 @@
-**SuperHoneyPot**  a computer system that is setup to act as a decoy to lure cyber attackers, and to detect, deflect or study attempts to gain unauthorized access to information systems, that would be designed to fit on a raspberry pi,a low cost and credit card sized computer. 
+**SuperHoneyPot** is a computer system that is setup to act as a decoy to lure cyber attackers, and to detect, deflect or study attempts to gain unauthorized access to information systems, that would be designed to fit on a raspberry pi,a low cost and credit card sized computer. 
